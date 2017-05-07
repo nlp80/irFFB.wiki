@@ -9,5 +9,5 @@ Early versions of the app (< 1.3) include functionality that facilitates blind t
 
 In versions 1.3 and above, the blind testing functionality and some of the less useful experimental FFB types have been removed and the ability to mix in extra effects based on telemetry was added.
 
-A guide to getting up and running is available in the [[Configuration|configuration]] page.
-The FFB types available are described in the [[FFB types|ffbTypes]] page.
+A guide to getting up and running is available in the [[Configuration|Configuration]] page.
+There answers to some FAQ at [[FAQ|FAQ]] and the FFB types available are described in the [[FFB types|FFB Types]] page.
