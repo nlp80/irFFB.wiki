@@ -7,7 +7,7 @@ Once installed, you can configure virtual devices using the [[vJoyConf|http://vj
 Once the vJoy device is configured, you can start irFFB. Below is a description of each of the options:
 
 * FFB device - Select your wheel device
-* FFB type - Select your desired [[FFB type|ffbTypes]]
+* FFB type - Select your desired [[FFB type|FFB Types]]
 * Min force - set the minimum force that will be applied to the wheel in non-direct modes
 * Max force - set the force that will correspond to maximum output in non-direct modes
 * Suspension effects - set the magnitude of effects generated from suspension telemetry
