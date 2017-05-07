@@ -29,5 +29,5 @@ From top to bottom, the traces are:
 5.   (yellow)  120 Hz
 6.   (magenta) 360 Hz
 
-[[https://github.com/nlp80/repository/blob/master/img/ffb.png|alt=ffb graph]]
+[[https://github.com/nlp80/irFFB/blob/master/ffb.png|alt=ffb graph]]
 
