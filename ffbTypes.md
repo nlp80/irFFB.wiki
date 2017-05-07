@@ -1,6 +1,6 @@
 # **FFB Types**
 
-The FFB types are divided into 2 main categories; those that are based on the iRacing telemetry output and those that are based on the normal, DirectInput FFB output ('DIRECT' modes). iRacing updates the telemetry near the end of each iteration of it's main loop (which is run 60 times per second) and the modes that are based on telemetry therefore have a minimum latency of ~ 15 ms. The minimum latency of the DIRECT modes is the same as the normal iRacing FFB. Where approximate latencies are listed, they are referenced to the normal iRacing FFB.
+The FFB types are divided into 2 main categories; those that are based on the iRacing telemetry output and those that are based on the normal, DirectInput FFB output ('direct' modes). iRacing updates the telemetry near the end of each iteration of it's main loop (which is run 60 times per second) and the modes that are based on telemetry therefore have a minimum latency of ~ 15 ms. The minimum latency of the direct modes is the same as the normal iRacing FFB. Where approximate latencies are listed, they are referenced to the normal iRacing FFB.
 
 * 60 Hz - SteeringWheelTorque telemetry data written out immediately to your wheel. Input rate: 60 Hz / Output rate: 60 Hz. Total extra latency ~ telemetry latency (15 ms).
 
@@ -17,3 +17,17 @@ The FFB types are divided into 2 main categories; those that are based on the iR
 * 60 Hz direct interpolated - iRacing FFB direct with cosine interpolation. Controlled by iRacing settings. Input rate: 60 Hz / Output rate: 360 Hz. Total extra latency ~ 14 ms (14 ms)
 
 * 60 Hz direct filtered - iRacing FFB direct, upsampled and passed through a low-latency digital FIR filter. Controlled by iRacing settings. Input rate: 60 Hz / Output rate: 360 Hz. Total extra latency ~ a few ms (a few ms)
+
+The following graph depicts a number of the different types with each offset in the Y axis for visibility. The offsets in the X (time) axis are an indication of the relative latencies. In terms of shape the bottom-most trace (360 Hz) should be considered the reference as it is the best indication available of what the physics output should look like. In terms of latency, the top-most trace (60 Hz direct) should be considered the reference since it is equivalent to the standard iRacing FFB.
+
+From top to bottom, the traces are:
+
+1.   (blue)    60 Hz direct
+2.   (black)   60 Hz direct filtered
+3.   (green)   60 Hz interpolated (linear interpolation)
+4.   (red)     60 Hz interpolated (cosine interpolation)
+5.   (yellow)  120 Hz
+6.   (magenta) 360 Hz
+
+[[https://github.com/nlp80/repository/blob/master/img/ffb.png|alt=ffb graph]]
+
