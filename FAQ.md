@@ -14,13 +14,13 @@ If you're after increased smoothness, extra detail and the most accurate feedbac
 
 * **Why is it necessary?**
 
-iRacing output FFB samples to your wheel 60 times per second. Your wheel simply applies the torque corresponding to each sample until the next sample arrives 1/60s later. This results in a 'jerky' feel and a low level of detail compared to what's available in the 360 Hz telemetry. Usually when you convert a digital representation of a signal into the analog domain you apply a filter or interpolate to achieve the best reproduction. This is particularly important at low sampling rates. The 60 Hz direct filtered mode applies a low-latency FIR to increase accuracy and improve smoothness whilst imposing only a few ms of latency. 
+iRacing outputs FFB samples to your wheel 60 times per second. Your wheel simply applies the torque corresponding to each sample until the next sample arrives 1/60s later. This results in a 'jerky' feel and a low level of detail compared to what's available in the 360 Hz telemetry. Usually when you convert a digital representation of a signal into the analog domain you apply a filter or interpolate to achieve the best reproduction. This is particularly important at low sampling rates. The 60 Hz direct filtered mode applies a low-latency FIR to increase accuracy and improve smoothness whilst imposing only a few ms of latency. 
 
 ***
 
 * **What's the disadvantage of the 360 Hz FFB type?**
 
-Whilst it provides the most accurate signal to your wheel, the 360 Hz data is only available in telemetry and is actually delivered at 60 Hz. This is because of the internal architecture of iRacing. Since telemetry is written out later during each iteration of the iRacing main loop and because irFFB has to space out the samples in time, the 360 Hz FFB type is delivered to the wheel with a latency of about 29 ms. Whilst this is a short period of time, you might find it makes a difference (or not). 
+Whilst it provides the most accurate signal to your wheel, the 360 Hz data is only available in telemetry and is actually delivered to irFFB at 60 Hz. This is because of the internal architecture of iRacing. Since telemetry is written out later during each iteration of the iRacing main loop and because irFFB has to space out the samples in time, the 360 Hz FFB type is delivered to the wheel with a latency of about 29 ms. Whilst this is a short period of time, you might find it makes a difference (or not). 
 
 ***
 
