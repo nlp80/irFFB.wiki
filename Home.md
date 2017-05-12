@@ -1,7 +1,7 @@
 
 # **irFFB**
 
-irFFB was created to experiment with the 360 Hz telemetry data that was recently made available by iRacing. The original intent was to feed the 360 Hz steering column torque data to a FFB steering wheel so that we could examine what benefits a higher FFB sampling rate might bring.
+irFFB was created to experiment with the 360 Hz telemetry data that was recently made available by iRacing. The original intent was to feed the 360 Hz steering column torque data to a FFB steering wheel so that we could examine what benefits a higher FFB sample rate might bring.
 
 The standard iRacing FFB output provides samples at 60 Hz, which is arguably not fast enough to generate an accurate (or pleasant) feel at the wheel. This is particularly noticeable with 'Direct Drive' wheels that output higher torques and have lower response times than gear or belt-driven equivalents. The 360 Hz data available in telemetry provides a significantly smoother signal at the wheel and conveys detail that is absent from the standard 60 Hz output.
 
