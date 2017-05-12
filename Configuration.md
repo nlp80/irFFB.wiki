@@ -16,15 +16,16 @@ Once the vJoy device is configured, you can start irFFB. Below is a description 
   * Select your desired [[FFB type|FFB Types]]
 * Min force
   * Set the minimum force that will be applied to the wheel
-  * Similar to the equivalent iRacing option
+  * The same as the equivalent option in iRacing
 * Max force
-  * Set the force (in Nm) that will correspond to maximum output, lower values produce stronger output
+  * Set the force (in Nm) that corresponds to maximum output, lower values produce stronger output
+  * The same as the equivalent option in iRacing (with linear mode and displayLinearInNm=1 set in app.ini)
 * Suspension bumps
   * Set the magnitude of extra bump/texture output generated from front suspension telemetry
   * Increases the effect of road surface irregularities, kerb strikes, etc
 * Suspension load
   * Set the magnitude of extra suspension load output generated from front suspension telemetry
-  * Adds force based on front suspension compression
+  * Adds forces based on front suspension compression
 * Use 360 Hz telemetry for suspension effects in direct modes
   * Only applies to direct modes
   * If checked, the (unfiltered) 360 Hz suspension telemetry is used. This allows you to mix in some of the higher frequency detail that's absent from the 60 Hz output
