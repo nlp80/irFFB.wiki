@@ -8,7 +8,7 @@ Once installed, you can configure virtual devices using the [[vJoyConf|http://vj
 
 ## irFFB
 
-Once the vJoy device is configured, you can start irFFB. Below is a description of each of the options:
+Download irFFB from the [[releases|releases]] page, extract it and run irFFB.exe. Below is a brief description of each of the irFFB options:
 
 * FFB device
   * Select your wheel here
