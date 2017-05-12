@@ -2,7 +2,7 @@
 ***
 * **What does it do?**
 
-irFFB allows you to feed the 360 Hz data that's made available in telemetry to your wheel to experience the increased smoothness and fidelity that accompanies a higher sampling rate. Alternatively, irFFB can apply a low-latency digital filter to the standard iRacing FFB output to give you significantly smoother feedback at a minimal latency cost. irFFB can also mix in effects generated from telemetry to add additional 'texture' to your feedback.
+irFFB allows you to feed the 360 Hz data that's made available in telemetry to your wheel to experience the increased smoothness and fidelity that accompanies a higher FFB sample rate. Alternatively, irFFB can apply a low-latency digital filter to the standard iRacing FFB output to give you significantly smoother feedback at a minimal latency cost. irFFB can also mix in effects generated from telemetry to add additional 'texture' to your feedback.
 
 ***
 
