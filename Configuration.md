@@ -26,6 +26,8 @@ Download irFFB from the [[releases|https://github.com/nlp80/irFFB/releases]] pag
 * Suspension load
   * Set the magnitude of extra suspension load output generated from front suspension telemetry
   * Adds forces based on front suspension compression
+* Increased longitudinal weight transfer effect
+  * Increases the amount by which lateral suspension load forces are scaled by longitudinal weight transfer 
 * Use 360 Hz telemetry for suspension effects in direct modes
   * Only applies to direct modes
   * If checked, the (unfiltered) 360 Hz suspension telemetry is used. This allows you to mix in some of the higher frequency detail that's absent from the 60 Hz output
