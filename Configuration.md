@@ -24,6 +24,8 @@ Download irFFB from the [[releases|https://github.com/nlp80/irFFB/releases]] pag
 * Suspension load
   * Set the magnitude of extra suspension load output generated from front suspension telemetry
   * Adds forces based on front suspension compression
+* SoP effect
+  * Increases the effect of rotation around the center of the front axle / rear lateral slip
 * Increased longitudinal weight transfer effect
   * Increases the amount by which lateral suspension load forces are scaled by longitudinal weight transfer 
 * Use 360 Hz telemetry for suspension effects in direct modes
