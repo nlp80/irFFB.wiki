@@ -38,4 +38,4 @@ You need to install the [[Microsoft VS2015 runtime|https://www.microsoft.com/en-
 
 * **Why do I have no FFB when using the direct modes?**
 
-This usually signifies that you need to recalibrate your steering in iRacing with irFFB running.
+This usually signifies that you need to recalibrate your steering in iRacing with irFFB running. If you have 'Use car specific settings' selected in iRacing, you will probably need to recalibrate your steering the first time you use each car with irFFB - it will be easier if you deselect 'Use car specific settings' in iRacing.
