@@ -52,7 +52,7 @@ If 'Use car specific settings' is selected, irFFB saves car specific settings in
 
 ## Wheel / controller
 
-We suggest that you disable any external filtering of the FFB signal if you are able to do so. For OSW users, this means setting the MMOS 'overall filter' to 0, setting the TBW to 'unlimited' in Granity and disabling the torque notch filter in Granity.
+We suggest that you disable any external filtering of the FFB signal if you are able to do so. For OSW users, this means setting the MMOS 'overall filter' to 0, setting TBW to 470 Hz or above in Granity and disabling the torque notch filter in Granity.
  
 ## iRacing
 
