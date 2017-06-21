@@ -6,6 +6,8 @@ Once installed, you can configure virtual devices using the [[vJoyConf|http://vj
 
 ## irFFB
 
+irFFB requires that the [[Microsoft VS2015 runtime|https://www.microsoft.com/en-gb/download/details.aspx?id=48145]] is installed. Most people will have this installed already but if you get an error message that says that MSVCP140.dll could not be found when you run irFFB, you'll need to download and install the runtime.
+
 Download irFFB from the [[releases|https://github.com/nlp80/irFFB/releases]] page, extract it and run irFFB.exe. Below is a brief description of each of the irFFB options:
 
 * FFB device
