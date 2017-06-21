@@ -29,3 +29,13 @@ Whilst it provides the most accurate signal to your wheel, the 360 Hz data is on
 60 Hz direct filtered applies a digital FIR that's been optimised to shape the signal appropriately whilst imposing the minimum delay. It will be difficult to compare with external filters on paper unless you know how those filters have been implemented but bear in mind that all filters / interpolators must impose some latency (some more than others).
 
 ***
+
+* **Why do I get an error message concerning MSVCP140.dll when I try to run irFFB?**
+
+You need to install the [[Microsoft VS2015 runtime|https://www.microsoft.com/en-gb/download/details.aspx?id=48145]].
+
+***
+
+* **Why do I have no FFB when using the direct modes?**
+
+This usually signifies that you need to recalibrate your steering in iRacing with irFFB running.
