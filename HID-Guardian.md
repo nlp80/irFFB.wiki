@@ -10,6 +10,8 @@ For many, neither of these issues present a problem. For the remainder, or just 
 
 Access the HidGuardian dialog from irFFB's settings menu. Click install and accept the UAC prompt. irFFB will download, install and configure HidGuardian and begin using it. The first time irFFB uses HidGuardian to hide a specific device, it will prompt you to unplug your wheel and plug it back in (or reboot if that's easier). Once you've done this, you should find that only irFFB can see your wheel (it even disappears from Windows' 'Game Controllers' application).
 
+_Note: Once HidGuardian is installed you should not move the irFFB binary because it installs itself as a Windows service, which will fail to start if the binary is moved!_
+
 To make your wheel visible to other applications, disable HidGuardian in the irFFB HidGuardian dialog. irFFB will prompt you to unplug your wheel and plug it back in and you should then find that your wheel is visible to all applications again.
 
 ## Details
