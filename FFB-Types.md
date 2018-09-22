@@ -18,5 +18,5 @@ From top to bottom, the traces are:
 2.   (red)     60 Hz direct filtered
 3.   (magenta) 360 Hz
 
-[[https://github.com/nlp80/irFFB/blob/master/ffb.png|alt=ffb graph]]
+![FFB chart](https://github.com/nlp80/irFFB/blob/master/ffb.png)
 
