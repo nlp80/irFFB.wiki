@@ -15,7 +15,7 @@ The following graph shows the standard iRacing FFB, 60 Hz direct filtered 360 an
 From top to bottom, the traces are:
 
 1.   (blue)    Standard iRacing FFB
-2.   (red)     60 Hz direct filtered
+2.   (red)     60 Hz direct filtered 360
 3.   (magenta) 360 Hz
 
 ![FFB chart](https://github.com/nlp80/irFFB/blob/master/ffb.png)
