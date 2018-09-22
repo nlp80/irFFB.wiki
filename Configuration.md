@@ -20,15 +20,17 @@ Download irFFB.exe from the [[releases|https://github.com/nlp80/irFFB/releases]]
 * Max force
   * Set the force (in Nm) that corresponds to maximum output, lower values produce stronger output
   * The same as the equivalent option in iRacing (with linear mode and displayLinearInNm=1 set in app.ini)
+* Damping
+  * Adds a torque opposite in sign and proportional to angular velocity of the wheel
+  * Some damping provides a more natural feel
 * Suspension bumps
   * Set the magnitude of extra bump/texture output generated from front suspension telemetry
   * Increases the effect of road surface irregularities, kerb strikes, etc
-* Suspension load
-  * Set the magnitude of extra suspension load output generated from front suspension telemetry
-  * Adds forces based on front suspension compression
-* Longitudinal factor
-  * Controls how much impact longitudinal weight transfer has on the 'Suspension load' effect
-  * You may need to decrease this for cars with greater suspension travel
+* Understeer
+  * Reduces torque when the front wheels have higher lateral slip
+  * Only implemented for some cars, slider is disabled when in cars for which it is not implemented
+* Understeer offset
+  * A 'deadzone' for the understeer effect, sets the minimum slip angle at which the understeer effect kick in
 * SoP
   * Increases the effect of rotation around the center of the front axle / rear lateral slip
 * SoP offset
@@ -58,13 +60,9 @@ The settings menu allows you to access configuration for the [[fan|Fan Control]]
 ### irFFB.ini
 
 If 'Use car specific settings' is selected, irFFB saves car specific settings in a file called irFFB.ini located in your Documents folder. irFFB creates this file automatically when necessary.
-
-## Wheel / controller
-
-We suggest that you disable any external filtering of the FFB signal if you are able to do so. For OSW users, this means setting the MMOS 'overall filter' to 0, setting TBW to 470 Hz or above in Granity and disabling the torque notch filter in Granity.
  
 ## iRacing
 
-The final step is to recalibrate your steering in iRacing with irFFB running. If all is well, you should find that the raw position in the iRacing calibration screen ranges from 0 to 65535 when you turn your wheel from stop to stop. If the wheel instead ranges from -32767 to 32767, iRacing has opened your wheel device instead of the vJoy device. Sometimes restarting irFFB with the calibration screen open and clicking 'reset' in the calibration screen can help in this case. 
+The final step is to recalibrate your steering in iRacing with irFFB running. If all is well, you should find that the raw position in the iRacing calibration screen ranges from 0 to 65535 when you turn your wheel from stop to stop. If the wheel instead ranges from -32767 to 32767, iRacing has opened your wheel device instead of the vJoy device. Sometimes restarting irFFB with the calibration screen open and clicking 'reset' in the calibration screen can help in this case. [[HidGuardian|HID Guardian]] provides a robust solution by hiding your wheel device from iRacing (and other processes that might interfere).
 
 When irFFB is running the force feedback controls in iRacing will be disabled and have no effect.
