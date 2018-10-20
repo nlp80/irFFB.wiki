@@ -2,7 +2,7 @@ Windows will only allow one application to send FFB data to your wheel at any gi
 
 irFFB attempts to retain acquisition of the wheel by reacquiring it whenever Windows tells us that we've lost it. Unfortunately this doesn't appear to work 100% of the time on all systems. 
 
-In addition, to use irFFB's direct modes, we need iRacing to open, read and send FFB data to the vJoy virtual device instead of your wheel. We arrange this by calibrating the steering in iRacing and ensuring that it selects the vJoy axis. This can be tricky because iRacing can detect both the vJoy axis and your wheel axis changing during during calibration.
+In addition, to use irFFB's direct modes, we need iRacing to open, read and send FFB data to the vJoy virtual device instead of your wheel. We arrange this by calibrating the steering in iRacing and ensuring that it selects the vJoy axis. This can be tricky because iRacing can detect both the vJoy axis and your wheel axis changing during calibration.
 
 For many, neither of these issues present a problem. For the remainder, or just to increase robustness, irFFB can install and configure the HidGuardian filter driver. [HidGuardian](https://github.com/ViGEm/HidGuardian) is a part of the [ViGEM](https://vigem.org/) project and allows us to hide your wheel from other applications. If HidGuardian is installed and enabled, irFFB will hide your wheel from any other application (including iRacing), which makes life a lot simpler.
 
